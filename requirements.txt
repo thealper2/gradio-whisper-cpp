@@ -1,0 +1,6 @@
+gradio==6.13.0
+numpy==2.4.4
+plotly==6.5.2
+Requests==2.33.1
+torch==2.10.0+cu128
+torchaudio==2.10.0
